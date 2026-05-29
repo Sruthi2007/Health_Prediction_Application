@@ -1,0 +1,1801 @@
+Glucose,Haemoglobin,Cholesterol,Condition
+130,9.9,291,"Anemia Risk, Heart Disease Risk"
+229,12.1,150,Diabetes Risk
+84,13.8,342,Heart Disease Risk
+95,14.5,195,Healthy
+272,13.3,160,Diabetes Risk
+250,7.1,201,"Diabetes Risk, Anemia Risk"
+110,5.1,293,"Anemia Risk, Heart Disease Risk"
+127,8.4,324,"Anemia Risk, Heart Disease Risk"
+253,9.2,258,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+76,13.0,153,Healthy
+233,15.8,279,"Diabetes Risk, Heart Disease Risk"
+98,6.5,349,"Anemia Risk, Heart Disease Risk"
+80,9.3,171,Anemia Risk
+78,5.2,323,"Anemia Risk, Heart Disease Risk"
+258,12.3,206,Diabetes Risk
+103,15.0,342,Heart Disease Risk
+220,6.2,296,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+70,16.0,291,Heart Disease Risk
+95,13.6,198,Healthy
+73,8.9,217,Anemia Risk
+194,13.7,282,"Diabetes Risk, Heart Disease Risk"
+203,15.0,263,"Diabetes Risk, Heart Disease Risk"
+240,5.7,345,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+103,6.2,191,Anemia Risk
+91,14.7,259,Heart Disease Risk
+107,14.0,242,Heart Disease Risk
+209,14.2,179,Diabetes Risk
+77,14.3,167,Healthy
+203,13.8,276,"Diabetes Risk, Heart Disease Risk"
+79,9.9,244,"Anemia Risk, Heart Disease Risk"
+82,5.7,199,Anemia Risk
+110,6.0,213,Anemia Risk
+259,15.3,164,Diabetes Risk
+297,7.0,188,"Diabetes Risk, Anemia Risk"
+97,7.7,245,"Anemia Risk, Heart Disease Risk"
+221,5.9,189,"Diabetes Risk, Anemia Risk"
+84,16.0,181,Healthy
+95,12.7,189,Healthy
+78,13.1,161,Healthy
+251,15.6,262,"Diabetes Risk, Heart Disease Risk"
+104,13.1,249,Heart Disease Risk
+239,13.9,176,Diabetes Risk
+77,6.7,212,Anemia Risk
+298,13.8,168,Diabetes Risk
+79,12.1,241,Heart Disease Risk
+192,5.8,261,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+185,14.9,211,Diabetes Risk
+246,12.8,298,"Diabetes Risk, Heart Disease Risk"
+73,9.7,198,Anemia Risk
+185,6.4,199,"Diabetes Risk, Anemia Risk"
+86,14.8,163,Healthy
+226,12.4,218,Diabetes Risk
+227,6.4,196,"Diabetes Risk, Anemia Risk"
+91,5.8,214,Anemia Risk
+245,12.1,307,"Diabetes Risk, Heart Disease Risk"
+241,12.4,158,Diabetes Risk
+74,7.1,214,Anemia Risk
+87,7.8,194,Anemia Risk
+100,13.7,283,Heart Disease Risk
+202,13.1,172,Diabetes Risk
+88,13.7,156,Healthy
+110,15.5,168,Healthy
+95,12.3,319,Heart Disease Risk
+82,15.5,263,Heart Disease Risk
+221,13.9,345,"Diabetes Risk, Heart Disease Risk"
+90,12.6,169,Healthy
+93,12.6,279,Heart Disease Risk
+97,13.9,186,Healthy
+196,8.9,210,"Diabetes Risk, Anemia Risk"
+82,12.2,254,Heart Disease Risk
+265,12.7,314,"Diabetes Risk, Heart Disease Risk"
+77,6.0,273,"Anemia Risk, Heart Disease Risk"
+242,9.8,150,"Diabetes Risk, Anemia Risk"
+98,15.8,177,Healthy
+71,13.2,310,Heart Disease Risk
+70,14.4,165,Healthy
+186,5.1,281,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+277,8.1,217,"Diabetes Risk, Anemia Risk"
+298,6.6,186,"Diabetes Risk, Anemia Risk"
+79,15.9,182,Healthy
+111,5.1,318,"Anemia Risk, Heart Disease Risk"
+98,14.8,173,Healthy
+230,14.7,160,Diabetes Risk
+112,14.9,258,Heart Disease Risk
+268,7.3,266,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+221,15.6,176,Diabetes Risk
+97,13.9,152,Healthy
+214,14.8,254,"Diabetes Risk, Heart Disease Risk"
+87,14.3,321,Heart Disease Risk
+242,8.6,217,"Diabetes Risk, Anemia Risk"
+223,8.9,181,"Diabetes Risk, Anemia Risk"
+209,5.1,300,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+87,13.4,178,Healthy
+126,13.7,246,Heart Disease Risk
+71,12.3,157,Healthy
+110,12.3,255,Heart Disease Risk
+86,7.5,282,"Anemia Risk, Heart Disease Risk"
+123,14.0,337,Heart Disease Risk
+268,12.9,169,Diabetes Risk
+113,15.7,309,Heart Disease Risk
+269,13.0,157,Diabetes Risk
+222,12.3,247,"Diabetes Risk, Heart Disease Risk"
+117,15.6,279,Heart Disease Risk
+111,9.4,257,"Anemia Risk, Heart Disease Risk"
+80,13.0,299,Heart Disease Risk
+261,12.4,182,Diabetes Risk
+100,12.4,151,Healthy
+83,12.8,194,Healthy
+100,12.7,166,Healthy
+96,6.3,269,"Anemia Risk, Heart Disease Risk"
+182,13.9,158,Diabetes Risk
+92,7.6,167,Anemia Risk
+108,13.3,313,Heart Disease Risk
+89,13.8,185,Healthy
+245,14.0,173,Diabetes Risk
+210,15.2,194,Diabetes Risk
+264,9.0,298,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+125,14.4,289,Heart Disease Risk
+83,14.2,187,Healthy
+90,15.6,333,Heart Disease Risk
+198,9.5,279,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+77,12.5,176,Healthy
+297,13.6,204,Diabetes Risk
+241,14.7,203,Diabetes Risk
+120,15.8,289,Heart Disease Risk
+117,14.1,346,Heart Disease Risk
+83,12.6,172,Healthy
+122,12.3,241,Heart Disease Risk
+75,14.4,255,Heart Disease Risk
+290,15.1,218,Diabetes Risk
+113,14.7,329,Heart Disease Risk
+190,9.8,160,"Diabetes Risk, Anemia Risk"
+108,7.7,183,Anemia Risk
+295,8.9,294,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+99,8.1,150,Anemia Risk
+266,15.0,171,Diabetes Risk
+102,12.3,163,Healthy
+246,6.7,289,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+82,9.6,167,Anemia Risk
+74,15.0,271,Heart Disease Risk
+82,8.6,205,Anemia Risk
+110,7.6,208,Anemia Risk
+286,13.0,341,"Diabetes Risk, Heart Disease Risk"
+109,13.8,270,Heart Disease Risk
+84,13.2,273,Heart Disease Risk
+224,12.4,174,Diabetes Risk
+185,5.4,273,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+102,14.1,164,Healthy
+102,6.5,152,Anemia Risk
+109,9.3,198,Anemia Risk
+120,5.8,266,"Anemia Risk, Heart Disease Risk"
+101,14.3,192,Healthy
+77,15.8,151,Healthy
+73,14.5,191,Healthy
+281,13.0,294,"Diabetes Risk, Heart Disease Risk"
+84,15.3,190,Healthy
+190,10.0,338,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+130,14.8,277,Heart Disease Risk
+107,12.5,189,Healthy
+217,12.4,189,Diabetes Risk
+127,12.6,324,Heart Disease Risk
+287,5.5,159,"Diabetes Risk, Anemia Risk"
+276,14.4,162,Diabetes Risk
+124,16.0,315,Heart Disease Risk
+99,14.7,157,Healthy
+291,7.1,240,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+94,12.1,150,Healthy
+269,12.5,339,"Diabetes Risk, Heart Disease Risk"
+74,12.8,314,Heart Disease Risk
+96,7.5,210,Anemia Risk
+93,7.0,150,Anemia Risk
+186,7.2,282,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+196,6.5,157,"Diabetes Risk, Anemia Risk"
+199,13.5,188,Diabetes Risk
+260,7.1,292,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+74,14.8,197,Healthy
+77,6.0,332,"Anemia Risk, Heart Disease Risk"
+70,8.0,196,Anemia Risk
+100,8.1,166,Anemia Risk
+96,8.8,191,Anemia Risk
+126,15.0,283,Heart Disease Risk
+287,13.1,277,"Diabetes Risk, Heart Disease Risk"
+117,14.9,300,Heart Disease Risk
+128,7.1,342,"Anemia Risk, Heart Disease Risk"
+89,9.6,220,Anemia Risk
+205,13.2,327,"Diabetes Risk, Heart Disease Risk"
+72,6.6,196,Anemia Risk
+79,15.4,152,Healthy
+107,15.7,162,Healthy
+93,8.2,185,Anemia Risk
+299,6.7,304,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+70,8.1,157,Anemia Risk
+77,14.5,303,Heart Disease Risk
+97,6.2,152,Anemia Risk
+200,13.9,189,Diabetes Risk
+92,12.3,195,Healthy
+88,15.7,182,Healthy
+90,15.4,271,Heart Disease Risk
+254,5.0,328,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+93,15.6,185,Healthy
+87,5.8,215,Anemia Risk
+226,13.1,212,Diabetes Risk
+74,15.0,303,Heart Disease Risk
+103,15.3,164,Healthy
+293,15.3,201,Diabetes Risk
+299,9.8,195,"Diabetes Risk, Anemia Risk"
+213,6.3,240,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+70,6.5,192,Anemia Risk
+74,12.5,159,Healthy
+126,13.3,276,Heart Disease Risk
+274,13.6,333,"Diabetes Risk, Heart Disease Risk"
+83,12.3,200,Healthy
+95,9.1,179,Anemia Risk
+95,14.5,161,Healthy
+279,14.5,160,Diabetes Risk
+94,12.1,267,Heart Disease Risk
+113,10.0,309,"Anemia Risk, Heart Disease Risk"
+244,15.1,324,"Diabetes Risk, Heart Disease Risk"
+76,6.3,297,"Anemia Risk, Heart Disease Risk"
+218,12.6,158,Diabetes Risk
+205,6.3,181,"Diabetes Risk, Anemia Risk"
+80,9.8,162,Anemia Risk
+99,6.9,178,Anemia Risk
+100,12.5,196,Healthy
+202,14.1,284,"Diabetes Risk, Heart Disease Risk"
+126,15.6,335,Heart Disease Risk
+97,9.0,254,"Anemia Risk, Heart Disease Risk"
+214,13.3,153,Diabetes Risk
+104,13.8,281,Heart Disease Risk
+257,13.0,211,Diabetes Risk
+107,13.6,311,Heart Disease Risk
+185,8.2,253,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+85,15.0,181,Healthy
+96,15.9,293,Heart Disease Risk
+83,15.4,310,Heart Disease Risk
+198,8.4,159,"Diabetes Risk, Anemia Risk"
+99,5.0,204,Anemia Risk
+96,9.1,196,Anemia Risk
+80,6.5,199,Anemia Risk
+83,9.7,210,Anemia Risk
+91,13.6,190,Healthy
+266,14.0,339,"Diabetes Risk, Heart Disease Risk"
+250,14.3,190,Diabetes Risk
+100,14.8,164,Healthy
+280,7.4,163,"Diabetes Risk, Anemia Risk"
+127,12.7,256,Heart Disease Risk
+98,8.8,175,Anemia Risk
+274,13.6,201,Diabetes Risk
+233,9.9,151,"Diabetes Risk, Anemia Risk"
+102,14.8,161,Healthy
+80,13.9,287,Heart Disease Risk
+223,12.1,216,Diabetes Risk
+76,13.8,350,Heart Disease Risk
+88,12.1,319,Heart Disease Risk
+267,12.9,219,Diabetes Risk
+242,13.9,182,Diabetes Risk
+70,7.3,170,Anemia Risk
+103,14.2,185,Healthy
+99,6.3,198,Anemia Risk
+202,8.1,173,"Diabetes Risk, Anemia Risk"
+91,5.7,299,"Anemia Risk, Heart Disease Risk"
+83,6.1,150,Anemia Risk
+225,12.4,242,"Diabetes Risk, Heart Disease Risk"
+88,8.6,157,Anemia Risk
+103,5.0,155,Anemia Risk
+72,8.1,211,Anemia Risk
+247,12.1,250,"Diabetes Risk, Heart Disease Risk"
+231,12.1,301,"Diabetes Risk, Heart Disease Risk"
+253,5.7,334,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+106,9.9,188,Anemia Risk
+74,14.9,180,Healthy
+80,15.2,198,Healthy
+285,14.2,188,Diabetes Risk
+125,14.6,303,Heart Disease Risk
+110,13.4,316,Heart Disease Risk
+99,12.1,248,Heart Disease Risk
+80,14.1,158,Healthy
+293,9.6,315,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+248,15.2,152,Diabetes Risk
+242,14.4,278,"Diabetes Risk, Heart Disease Risk"
+108,16.0,181,Healthy
+281,7.5,214,"Diabetes Risk, Anemia Risk"
+88,8.1,204,Anemia Risk
+81,8.9,324,"Anemia Risk, Heart Disease Risk"
+93,14.3,191,Healthy
+183,9.2,318,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+246,15.9,163,Diabetes Risk
+214,12.1,340,"Diabetes Risk, Heart Disease Risk"
+256,7.7,201,"Diabetes Risk, Anemia Risk"
+78,15.7,151,Healthy
+123,15.6,274,Heart Disease Risk
+265,8.6,328,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+252,14.4,179,Diabetes Risk
+238,12.0,192,Diabetes Risk
+80,15.4,338,Heart Disease Risk
+238,8.3,260,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+276,12.4,255,"Diabetes Risk, Heart Disease Risk"
+205,12.1,307,"Diabetes Risk, Heart Disease Risk"
+115,13.3,344,Heart Disease Risk
+84,13.2,265,Heart Disease Risk
+219,9.1,161,"Diabetes Risk, Anemia Risk"
+82,8.2,199,Anemia Risk
+268,8.2,190,"Diabetes Risk, Anemia Risk"
+92,12.5,321,Heart Disease Risk
+259,13.8,183,Diabetes Risk
+223,6.2,220,"Diabetes Risk, Anemia Risk"
+120,7.4,268,"Anemia Risk, Heart Disease Risk"
+230,12.8,316,"Diabetes Risk, Heart Disease Risk"
+191,15.8,190,Diabetes Risk
+249,5.1,176,"Diabetes Risk, Anemia Risk"
+94,12.1,194,Healthy
+129,9.5,304,"Anemia Risk, Heart Disease Risk"
+98,12.1,190,Healthy
+261,12.5,278,"Diabetes Risk, Heart Disease Risk"
+80,7.7,301,"Anemia Risk, Heart Disease Risk"
+263,15.1,218,Diabetes Risk
+222,6.5,205,"Diabetes Risk, Anemia Risk"
+193,14.3,259,"Diabetes Risk, Heart Disease Risk"
+80,13.7,165,Healthy
+108,13.9,179,Healthy
+290,12.7,188,Diabetes Risk
+265,13.1,263,"Diabetes Risk, Heart Disease Risk"
+206,14.4,174,Diabetes Risk
+104,15.5,186,Healthy
+86,15.7,179,Healthy
+86,13.7,182,Healthy
+300,13.9,174,Diabetes Risk
+81,9.3,315,"Anemia Risk, Heart Disease Risk"
+242,12.6,184,Diabetes Risk
+75,14.8,157,Healthy
+128,13.7,251,Heart Disease Risk
+207,13.2,179,Diabetes Risk
+81,7.4,178,Anemia Risk
+100,13.0,185,Healthy
+223,12.4,211,Diabetes Risk
+93,12.8,285,Heart Disease Risk
+73,7.1,332,"Anemia Risk, Heart Disease Risk"
+100,9.7,177,Anemia Risk
+70,5.9,183,Anemia Risk
+105,15.5,193,Healthy
+262,13.4,181,Diabetes Risk
+185,12.5,167,Diabetes Risk
+198,13.0,192,Diabetes Risk
+285,15.2,307,"Diabetes Risk, Heart Disease Risk"
+97,14.9,307,Heart Disease Risk
+278,6.3,312,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+86,6.5,267,"Anemia Risk, Heart Disease Risk"
+296,13.2,178,Diabetes Risk
+290,9.9,253,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+112,8.0,302,"Anemia Risk, Heart Disease Risk"
+86,15.0,168,Healthy
+92,9.8,188,Anemia Risk
+127,7.3,300,"Anemia Risk, Heart Disease Risk"
+75,7.3,305,"Anemia Risk, Heart Disease Risk"
+106,5.1,350,"Anemia Risk, Heart Disease Risk"
+109,6.5,174,Anemia Risk
+198,9.6,201,"Diabetes Risk, Anemia Risk"
+254,7.9,308,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+240,14.9,151,Diabetes Risk
+83,15.3,159,Healthy
+183,12.6,172,Diabetes Risk
+260,5.3,243,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+102,8.9,331,"Anemia Risk, Heart Disease Risk"
+287,15.4,292,"Diabetes Risk, Heart Disease Risk"
+73,6.8,197,Anemia Risk
+105,13.4,159,Healthy
+231,7.4,215,"Diabetes Risk, Anemia Risk"
+267,6.9,211,"Diabetes Risk, Anemia Risk"
+95,5.8,242,"Anemia Risk, Heart Disease Risk"
+96,15.7,350,Heart Disease Risk
+96,8.3,154,Anemia Risk
+89,13.2,167,Healthy
+274,15.5,190,Diabetes Risk
+75,5.5,153,Anemia Risk
+229,6.7,204,"Diabetes Risk, Anemia Risk"
+82,14.4,348,Heart Disease Risk
+270,9.1,204,"Diabetes Risk, Anemia Risk"
+96,7.9,195,Anemia Risk
+232,6.4,175,"Diabetes Risk, Anemia Risk"
+118,13.5,267,Heart Disease Risk
+286,14.9,160,Diabetes Risk
+94,15.4,304,Heart Disease Risk
+247,7.7,343,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+190,5.3,171,"Diabetes Risk, Anemia Risk"
+111,9.5,321,"Anemia Risk, Heart Disease Risk"
+100,12.1,324,Heart Disease Risk
+213,14.8,294,"Diabetes Risk, Heart Disease Risk"
+79,14.7,192,Healthy
+105,13.1,150,Healthy
+111,13.5,280,Heart Disease Risk
+268,12.9,276,"Diabetes Risk, Heart Disease Risk"
+234,13.7,192,Diabetes Risk
+210,13.4,294,"Diabetes Risk, Heart Disease Risk"
+106,13.8,167,Healthy
+216,8.4,326,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+279,13.8,285,"Diabetes Risk, Heart Disease Risk"
+80,7.4,289,"Anemia Risk, Heart Disease Risk"
+70,12.4,191,Healthy
+244,13.8,321,"Diabetes Risk, Heart Disease Risk"
+82,15.9,192,Healthy
+264,16.0,216,Diabetes Risk
+82,15.8,267,Heart Disease Risk
+124,15.4,292,Heart Disease Risk
+214,9.0,261,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+79,15.9,193,Healthy
+259,9.7,336,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+79,9.8,197,Anemia Risk
+122,14.1,263,Heart Disease Risk
+104,15.3,174,Healthy
+201,13.8,207,Diabetes Risk
+250,6.7,179,"Diabetes Risk, Anemia Risk"
+81,14.0,325,Heart Disease Risk
+252,12.6,318,"Diabetes Risk, Heart Disease Risk"
+185,9.6,178,"Diabetes Risk, Anemia Risk"
+78,12.9,161,Healthy
+262,13.1,169,Diabetes Risk
+247,12.5,156,Diabetes Risk
+96,5.1,182,Anemia Risk
+99,14.2,334,Heart Disease Risk
+76,8.0,185,Anemia Risk
+284,9.8,201,"Diabetes Risk, Anemia Risk"
+104,15.8,172,Healthy
+98,13.1,301,Heart Disease Risk
+232,15.5,220,Diabetes Risk
+104,14.6,168,Healthy
+284,14.1,332,"Diabetes Risk, Heart Disease Risk"
+189,12.9,303,"Diabetes Risk, Heart Disease Risk"
+232,5.9,208,"Diabetes Risk, Anemia Risk"
+77,8.0,176,Anemia Risk
+234,15.2,219,Diabetes Risk
+74,13.9,304,Heart Disease Risk
+111,15.1,300,Heart Disease Risk
+183,6.5,243,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+257,7.7,187,"Diabetes Risk, Anemia Risk"
+82,5.2,186,Anemia Risk
+203,13.8,189,Diabetes Risk
+276,12.9,167,Diabetes Risk
+198,14.2,182,Diabetes Risk
+198,15.3,163,Diabetes Risk
+78,6.9,153,Anemia Risk
+200,14.8,199,Diabetes Risk
+233,7.1,208,"Diabetes Risk, Anemia Risk"
+95,7.4,158,Anemia Risk
+258,5.5,317,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+74,13.1,325,Heart Disease Risk
+89,9.9,191,Anemia Risk
+84,7.0,213,Anemia Risk
+245,5.3,321,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+180,15.9,170,Diabetes Risk
+249,15.7,255,"Diabetes Risk, Heart Disease Risk"
+110,6.4,193,Anemia Risk
+121,15.5,241,Heart Disease Risk
+269,7.4,287,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+72,13.5,150,Healthy
+217,7.1,245,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+125,13.8,327,Heart Disease Risk
+288,9.1,328,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+104,12.2,263,Heart Disease Risk
+109,12.6,299,Heart Disease Risk
+266,13.2,187,Diabetes Risk
+93,14.6,248,Heart Disease Risk
+272,6.8,179,"Diabetes Risk, Anemia Risk"
+75,6.6,208,Anemia Risk
+92,6.3,190,Anemia Risk
+274,8.7,307,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+191,15.8,198,Diabetes Risk
+252,13.9,329,"Diabetes Risk, Heart Disease Risk"
+233,14.9,164,Diabetes Risk
+283,12.3,316,"Diabetes Risk, Heart Disease Risk"
+86,8.3,163,Anemia Risk
+125,13.5,330,Heart Disease Risk
+188,13.3,212,Diabetes Risk
+187,8.8,182,"Diabetes Risk, Anemia Risk"
+84,7.5,312,"Anemia Risk, Heart Disease Risk"
+79,12.6,158,Healthy
+77,6.7,196,Anemia Risk
+92,12.7,251,Heart Disease Risk
+122,12.8,348,Heart Disease Risk
+72,14.2,162,Healthy
+81,7.6,220,Anemia Risk
+267,15.1,190,Diabetes Risk
+107,8.7,218,Anemia Risk
+81,13.8,163,Healthy
+76,15.0,296,Heart Disease Risk
+104,14.0,167,Healthy
+113,6.7,338,"Anemia Risk, Heart Disease Risk"
+83,13.7,183,Healthy
+110,14.5,153,Healthy
+259,6.2,183,"Diabetes Risk, Anemia Risk"
+94,6.5,152,Anemia Risk
+250,12.5,165,Diabetes Risk
+92,6.5,167,Anemia Risk
+74,14.8,262,Heart Disease Risk
+85,8.7,315,"Anemia Risk, Heart Disease Risk"
+287,13.1,291,"Diabetes Risk, Heart Disease Risk"
+300,5.9,287,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+85,13.8,158,Healthy
+97,7.5,219,Anemia Risk
+233,12.2,182,Diabetes Risk
+234,14.8,163,Diabetes Risk
+106,12.5,277,Heart Disease Risk
+74,15.3,197,Healthy
+100,13.7,164,Healthy
+247,6.5,201,"Diabetes Risk, Anemia Risk"
+249,6.4,177,"Diabetes Risk, Anemia Risk"
+107,9.0,166,Anemia Risk
+130,14.7,339,Heart Disease Risk
+225,12.1,339,"Diabetes Risk, Heart Disease Risk"
+112,14.5,340,Heart Disease Risk
+83,13.1,299,Heart Disease Risk
+102,15.4,346,Heart Disease Risk
+104,6.6,175,Anemia Risk
+85,14.0,191,Healthy
+213,13.9,179,Diabetes Risk
+239,13.2,317,"Diabetes Risk, Heart Disease Risk"
+296,7.6,195,"Diabetes Risk, Anemia Risk"
+101,6.3,165,Anemia Risk
+111,9.5,279,"Anemia Risk, Heart Disease Risk"
+244,7.1,315,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+185,8.1,341,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+124,9.4,299,"Anemia Risk, Heart Disease Risk"
+105,13.2,177,Healthy
+84,13.8,163,Healthy
+107,15.6,342,Heart Disease Risk
+187,9.6,150,"Diabetes Risk, Anemia Risk"
+110,15.3,170,Healthy
+189,6.5,189,"Diabetes Risk, Anemia Risk"
+189,13.5,200,Diabetes Risk
+291,15.7,201,Diabetes Risk
+191,12.4,152,Diabetes Risk
+93,14.8,274,Heart Disease Risk
+217,9.1,186,"Diabetes Risk, Anemia Risk"
+99,14.3,312,Heart Disease Risk
+89,15.7,297,Heart Disease Risk
+114,13.7,325,Heart Disease Risk
+118,13.9,342,Heart Disease Risk
+76,13.6,158,Healthy
+196,13.7,159,Diabetes Risk
+248,12.8,284,"Diabetes Risk, Heart Disease Risk"
+72,13.6,159,Healthy
+73,13.6,319,Heart Disease Risk
+251,5.3,178,"Diabetes Risk, Anemia Risk"
+127,15.3,253,Heart Disease Risk
+274,14.7,271,"Diabetes Risk, Heart Disease Risk"
+78,10.0,166,Anemia Risk
+210,6.9,193,"Diabetes Risk, Anemia Risk"
+188,12.0,242,"Diabetes Risk, Heart Disease Risk"
+102,7.8,217,Anemia Risk
+206,8.3,191,"Diabetes Risk, Anemia Risk"
+108,12.4,195,Healthy
+105,15.9,180,Healthy
+103,7.3,210,Anemia Risk
+77,9.2,180,Anemia Risk
+107,15.7,292,Heart Disease Risk
+272,9.2,208,"Diabetes Risk, Anemia Risk"
+250,12.7,292,"Diabetes Risk, Heart Disease Risk"
+235,5.8,255,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+72,12.5,200,Healthy
+100,15.0,250,Heart Disease Risk
+88,14.9,298,Heart Disease Risk
+182,7.2,213,"Diabetes Risk, Anemia Risk"
+83,5.1,154,Anemia Risk
+239,15.8,209,Diabetes Risk
+193,7.2,269,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+232,12.1,202,Diabetes Risk
+120,15.3,274,Heart Disease Risk
+73,7.8,217,Anemia Risk
+240,7.9,153,"Diabetes Risk, Anemia Risk"
+195,12.9,285,"Diabetes Risk, Heart Disease Risk"
+109,8.5,212,Anemia Risk
+266,15.4,215,Diabetes Risk
+232,14.6,182,Diabetes Risk
+293,7.7,308,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+229,13.6,171,Diabetes Risk
+71,14.2,173,Healthy
+205,15.5,240,"Diabetes Risk, Heart Disease Risk"
+97,15.6,344,Heart Disease Risk
+226,9.6,255,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+100,13.1,302,Heart Disease Risk
+250,6.4,260,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+278,15.0,286,"Diabetes Risk, Heart Disease Risk"
+73,8.4,291,"Anemia Risk, Heart Disease Risk"
+109,15.9,165,Healthy
+300,14.1,158,Diabetes Risk
+275,7.4,206,"Diabetes Risk, Anemia Risk"
+217,15.1,215,Diabetes Risk
+104,7.6,204,Anemia Risk
+100,13.8,256,Heart Disease Risk
+286,12.2,191,Diabetes Risk
+208,9.1,298,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+300,9.5,260,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+72,15.0,158,Healthy
+285,14.8,345,"Diabetes Risk, Heart Disease Risk"
+231,8.0,169,"Diabetes Risk, Anemia Risk"
+239,15.4,170,Diabetes Risk
+88,5.6,240,"Anemia Risk, Heart Disease Risk"
+255,14.8,201,Diabetes Risk
+129,15.8,265,Heart Disease Risk
+106,8.5,155,Anemia Risk
+90,15.4,305,Heart Disease Risk
+122,13.1,260,Heart Disease Risk
+184,15.8,185,Diabetes Risk
+214,15.4,178,Diabetes Risk
+100,12.1,150,Healthy
+101,7.6,193,Anemia Risk
+73,9.8,316,"Anemia Risk, Heart Disease Risk"
+105,15.1,182,Healthy
+108,13.4,192,Healthy
+184,14.1,309,"Diabetes Risk, Heart Disease Risk"
+263,13.2,338,"Diabetes Risk, Heart Disease Risk"
+102,8.2,156,Anemia Risk
+91,8.7,202,Anemia Risk
+101,14.3,182,Healthy
+81,14.6,157,Healthy
+99,9.7,166,Anemia Risk
+276,9.2,209,"Diabetes Risk, Anemia Risk"
+119,6.4,347,"Anemia Risk, Heart Disease Risk"
+239,14.2,169,Diabetes Risk
+98,8.9,215,Anemia Risk
+94,6.5,294,"Anemia Risk, Heart Disease Risk"
+230,14.0,168,Diabetes Risk
+253,14.0,314,"Diabetes Risk, Heart Disease Risk"
+278,13.7,157,Diabetes Risk
+292,12.9,321,"Diabetes Risk, Heart Disease Risk"
+205,13.2,269,"Diabetes Risk, Heart Disease Risk"
+94,7.1,330,"Anemia Risk, Heart Disease Risk"
+81,8.8,296,"Anemia Risk, Heart Disease Risk"
+93,14.7,183,Healthy
+101,8.7,215,Anemia Risk
+106,7.7,201,Anemia Risk
+189,6.6,296,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+212,13.2,152,Diabetes Risk
+186,8.3,267,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+106,8.4,154,Anemia Risk
+269,14.7,190,Diabetes Risk
+90,7.7,217,Anemia Risk
+195,9.6,295,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+76,6.2,173,Anemia Risk
+127,8.1,295,"Anemia Risk, Heart Disease Risk"
+216,15.2,176,Diabetes Risk
+250,13.3,300,"Diabetes Risk, Heart Disease Risk"
+225,13.7,165,Diabetes Risk
+184,13.2,204,Diabetes Risk
+85,7.9,281,"Anemia Risk, Heart Disease Risk"
+265,13.8,157,Diabetes Risk
+233,7.3,187,"Diabetes Risk, Anemia Risk"
+80,15.5,272,Heart Disease Risk
+240,15.9,276,"Diabetes Risk, Heart Disease Risk"
+295,15.7,340,"Diabetes Risk, Heart Disease Risk"
+261,14.0,171,Diabetes Risk
+90,13.0,160,Healthy
+119,15.9,264,Heart Disease Risk
+91,5.1,188,Anemia Risk
+90,15.1,319,Heart Disease Risk
+89,5.7,172,Anemia Risk
+73,8.3,176,Anemia Risk
+90,6.9,156,Anemia Risk
+103,16.0,189,Healthy
+191,13.2,209,Diabetes Risk
+129,15.3,292,Heart Disease Risk
+87,15.3,181,Healthy
+71,12.7,163,Healthy
+252,14.1,183,Diabetes Risk
+244,7.2,213,"Diabetes Risk, Anemia Risk"
+243,14.9,210,Diabetes Risk
+92,9.7,159,Anemia Risk
+109,15.7,260,Heart Disease Risk
+241,15.8,192,Diabetes Risk
+78,15.2,190,Healthy
+96,6.8,200,Anemia Risk
+94,12.4,175,Healthy
+241,5.8,174,"Diabetes Risk, Anemia Risk"
+78,6.7,304,"Anemia Risk, Heart Disease Risk"
+235,5.8,265,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+229,9.7,215,"Diabetes Risk, Anemia Risk"
+88,13.5,160,Healthy
+77,5.1,314,"Anemia Risk, Heart Disease Risk"
+249,9.4,316,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+93,5.1,190,Anemia Risk
+73,7.8,210,Anemia Risk
+73,5.9,202,Anemia Risk
+244,12.2,276,"Diabetes Risk, Heart Disease Risk"
+83,13.1,279,Heart Disease Risk
+287,9.5,165,"Diabetes Risk, Anemia Risk"
+88,10.0,193,Anemia Risk
+95,5.0,157,Anemia Risk
+100,12.3,286,Heart Disease Risk
+129,14.5,249,Heart Disease Risk
+102,14.4,170,Healthy
+109,14.2,262,Heart Disease Risk
+76,5.9,260,"Anemia Risk, Heart Disease Risk"
+74,14.5,152,Healthy
+247,14.5,215,Diabetes Risk
+194,6.8,220,"Diabetes Risk, Anemia Risk"
+107,12.8,322,Heart Disease Risk
+70,5.3,199,Anemia Risk
+90,6.2,213,Anemia Risk
+108,13.0,349,Heart Disease Risk
+87,7.4,207,Anemia Risk
+83,13.3,151,Healthy
+76,5.2,330,"Anemia Risk, Heart Disease Risk"
+96,13.4,308,Heart Disease Risk
+123,9.4,303,"Anemia Risk, Heart Disease Risk"
+92,12.5,285,Heart Disease Risk
+73,9.0,169,Anemia Risk
+84,8.0,191,Anemia Risk
+195,15.9,155,Diabetes Risk
+226,14.6,180,Diabetes Risk
+181,13.7,179,Diabetes Risk
+107,7.0,316,"Anemia Risk, Heart Disease Risk"
+229,14.0,301,"Diabetes Risk, Heart Disease Risk"
+259,6.7,257,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+74,14.4,171,Healthy
+123,7.5,251,"Anemia Risk, Heart Disease Risk"
+71,6.2,190,Anemia Risk
+265,12.3,153,Diabetes Risk
+70,12.0,249,Heart Disease Risk
+123,5.2,318,"Anemia Risk, Heart Disease Risk"
+203,10.0,254,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+78,14.8,192,Healthy
+101,6.3,289,"Anemia Risk, Heart Disease Risk"
+276,14.2,187,Diabetes Risk
+82,9.3,266,"Anemia Risk, Heart Disease Risk"
+226,13.1,183,Diabetes Risk
+252,15.2,185,Diabetes Risk
+102,7.4,163,Anemia Risk
+209,14.4,199,Diabetes Risk
+96,8.2,180,Anemia Risk
+90,15.1,178,Healthy
+207,15.9,216,Diabetes Risk
+77,15.3,330,Heart Disease Risk
+262,13.4,214,Diabetes Risk
+128,14.2,280,Heart Disease Risk
+87,12.9,342,Heart Disease Risk
+74,12.5,162,Healthy
+192,14.3,196,Diabetes Risk
+125,13.6,329,Heart Disease Risk
+84,8.3,197,Anemia Risk
+195,16.0,217,Diabetes Risk
+218,13.6,296,"Diabetes Risk, Heart Disease Risk"
+126,13.6,329,Heart Disease Risk
+111,15.1,318,Heart Disease Risk
+130,12.7,332,Heart Disease Risk
+285,5.8,187,"Diabetes Risk, Anemia Risk"
+109,5.5,208,Anemia Risk
+84,12.2,172,Healthy
+258,9.6,176,"Diabetes Risk, Anemia Risk"
+196,13.3,328,"Diabetes Risk, Heart Disease Risk"
+285,8.4,186,"Diabetes Risk, Anemia Risk"
+181,6.3,256,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+197,9.6,192,"Diabetes Risk, Anemia Risk"
+254,14.8,308,"Diabetes Risk, Heart Disease Risk"
+129,5.5,274,"Anemia Risk, Heart Disease Risk"
+79,5.7,216,Anemia Risk
+109,8.6,339,"Anemia Risk, Heart Disease Risk"
+100,15.9,155,Healthy
+123,15.7,289,Heart Disease Risk
+88,12.1,290,Heart Disease Risk
+218,13.7,200,Diabetes Risk
+180,9.1,306,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+76,14.9,191,Healthy
+84,15.9,245,Heart Disease Risk
+94,5.3,184,Anemia Risk
+207,15.6,151,Diabetes Risk
+105,14.9,323,Heart Disease Risk
+240,15.6,178,Diabetes Risk
+84,13.2,243,Heart Disease Risk
+273,12.5,205,Diabetes Risk
+250,5.5,190,"Diabetes Risk, Anemia Risk"
+247,15.7,181,Diabetes Risk
+222,14.0,182,Diabetes Risk
+255,14.8,163,Diabetes Risk
+77,13.4,162,Healthy
+108,9.5,189,Anemia Risk
+85,8.5,203,Anemia Risk
+101,15.0,182,Healthy
+124,13.6,257,Heart Disease Risk
+245,8.4,256,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+216,13.1,219,Diabetes Risk
+259,10.0,165,"Diabetes Risk, Anemia Risk"
+183,9.1,276,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+81,14.9,285,Heart Disease Risk
+82,13.8,183,Healthy
+88,6.3,345,"Anemia Risk, Heart Disease Risk"
+108,9.4,161,Anemia Risk
+72,5.7,174,Anemia Risk
+254,15.0,197,Diabetes Risk
+104,7.0,167,Anemia Risk
+268,8.0,331,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+112,9.5,279,"Anemia Risk, Heart Disease Risk"
+78,15.6,176,Healthy
+105,13.5,321,Heart Disease Risk
+98,8.5,201,Anemia Risk
+119,15.9,312,Heart Disease Risk
+292,15.9,188,Diabetes Risk
+84,14.8,178,Healthy
+254,8.3,271,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+100,13.4,169,Healthy
+119,12.3,293,Heart Disease Risk
+296,6.9,162,"Diabetes Risk, Anemia Risk"
+107,7.6,178,Anemia Risk
+191,7.8,265,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+98,13.9,151,Healthy
+95,9.1,193,Anemia Risk
+101,6.3,164,Anemia Risk
+205,5.2,300,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+236,13.4,165,Diabetes Risk
+82,15.3,190,Healthy
+222,7.1,216,"Diabetes Risk, Anemia Risk"
+256,14.2,161,Diabetes Risk
+113,7.0,296,"Anemia Risk, Heart Disease Risk"
+100,8.7,178,Anemia Risk
+77,13.6,176,Healthy
+249,14.1,241,"Diabetes Risk, Heart Disease Risk"
+260,15.6,167,Diabetes Risk
+86,15.7,152,Healthy
+98,16.0,164,Healthy
+73,8.2,170,Anemia Risk
+73,15.0,244,Heart Disease Risk
+123,15.9,285,Heart Disease Risk
+193,9.2,214,"Diabetes Risk, Anemia Risk"
+104,14.2,252,Heart Disease Risk
+216,12.7,191,Diabetes Risk
+102,8.9,187,Anemia Risk
+254,7.8,201,"Diabetes Risk, Anemia Risk"
+255,9.2,333,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+101,15.7,268,Heart Disease Risk
+92,12.3,168,Healthy
+255,7.9,191,"Diabetes Risk, Anemia Risk"
+244,14.9,212,Diabetes Risk
+85,9.8,319,"Anemia Risk, Heart Disease Risk"
+197,15.5,305,"Diabetes Risk, Heart Disease Risk"
+251,7.3,304,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+128,13.7,320,Heart Disease Risk
+87,12.6,169,Healthy
+71,15.1,240,Heart Disease Risk
+193,12.1,341,"Diabetes Risk, Heart Disease Risk"
+81,5.2,191,Anemia Risk
+253,8.6,249,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+259,13.2,173,Diabetes Risk
+223,12.1,200,Diabetes Risk
+185,5.2,263,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+101,9.4,172,Anemia Risk
+73,14.0,160,Healthy
+89,12.6,240,Heart Disease Risk
+185,16.0,177,Diabetes Risk
+105,8.2,205,Anemia Risk
+102,13.4,270,Heart Disease Risk
+86,5.2,185,Anemia Risk
+213,13.1,198,Diabetes Risk
+90,13.8,330,Heart Disease Risk
+127,13.2,306,Heart Disease Risk
+270,15.9,281,"Diabetes Risk, Heart Disease Risk"
+260,8.5,328,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+121,13.0,281,Heart Disease Risk
+89,13.4,179,Healthy
+287,14.1,314,"Diabetes Risk, Heart Disease Risk"
+99,14.2,294,Heart Disease Risk
+109,9.7,215,Anemia Risk
+226,6.9,178,"Diabetes Risk, Anemia Risk"
+128,13.7,338,Heart Disease Risk
+107,9.6,266,"Anemia Risk, Heart Disease Risk"
+84,9.7,157,Anemia Risk
+235,9.5,311,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+103,14.1,322,Heart Disease Risk
+74,12.5,309,Heart Disease Risk
+113,14.1,305,Heart Disease Risk
+80,13.7,181,Healthy
+108,7.0,169,Anemia Risk
+87,12.3,155,Healthy
+108,13.0,195,Healthy
+122,14.5,260,Heart Disease Risk
+291,13.2,164,Diabetes Risk
+82,6.0,214,Anemia Risk
+244,12.5,170,Diabetes Risk
+230,12.4,301,"Diabetes Risk, Heart Disease Risk"
+222,5.4,193,"Diabetes Risk, Anemia Risk"
+81,13.6,160,Healthy
+282,15.6,174,Diabetes Risk
+96,14.0,164,Healthy
+233,14.7,175,Diabetes Risk
+201,15.7,191,Diabetes Risk
+89,15.7,200,Healthy
+74,15.7,159,Healthy
+75,13.1,298,Heart Disease Risk
+116,13.5,318,Heart Disease Risk
+98,5.1,198,Anemia Risk
+256,14.7,187,Diabetes Risk
+77,15.3,185,Healthy
+117,13.2,346,Heart Disease Risk
+267,15.5,314,"Diabetes Risk, Heart Disease Risk"
+227,14.0,174,Diabetes Risk
+183,15.6,167,Diabetes Risk
+105,9.3,290,"Anemia Risk, Heart Disease Risk"
+98,13.5,349,Heart Disease Risk
+95,14.9,342,Heart Disease Risk
+77,13.3,164,Healthy
+82,7.0,179,Anemia Risk
+121,6.8,272,"Anemia Risk, Heart Disease Risk"
+104,14.0,315,Heart Disease Risk
+226,5.3,184,"Diabetes Risk, Anemia Risk"
+105,15.5,176,Healthy
+102,7.2,183,Anemia Risk
+105,12.6,165,Healthy
+223,6.6,323,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+81,15.4,190,Healthy
+85,15.4,173,Healthy
+86,14.9,194,Healthy
+102,9.8,271,"Anemia Risk, Heart Disease Risk"
+222,13.1,157,Diabetes Risk
+261,12.8,244,"Diabetes Risk, Heart Disease Risk"
+70,8.6,214,Anemia Risk
+96,7.3,203,Anemia Risk
+227,8.1,179,"Diabetes Risk, Anemia Risk"
+217,14.8,210,Diabetes Risk
+80,9.9,336,"Anemia Risk, Heart Disease Risk"
+85,6.6,330,"Anemia Risk, Heart Disease Risk"
+85,7.4,213,Anemia Risk
+248,5.8,194,"Diabetes Risk, Anemia Risk"
+122,9.2,346,"Anemia Risk, Heart Disease Risk"
+105,14.6,271,Heart Disease Risk
+258,9.0,264,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+85,15.3,198,Healthy
+92,15.1,173,Healthy
+75,7.0,173,Anemia Risk
+74,5.6,170,Anemia Risk
+112,9.0,291,"Anemia Risk, Heart Disease Risk"
+72,8.5,171,Anemia Risk
+109,6.4,163,Anemia Risk
+101,7.2,220,Anemia Risk
+124,12.9,253,Heart Disease Risk
+88,7.5,193,Anemia Risk
+270,14.4,201,Diabetes Risk
+262,12.4,284,"Diabetes Risk, Heart Disease Risk"
+97,13.7,245,Heart Disease Risk
+91,12.7,318,Heart Disease Risk
+88,15.6,185,Healthy
+215,14.6,170,Diabetes Risk
+88,12.6,298,Heart Disease Risk
+75,16.0,175,Healthy
+209,9.2,182,"Diabetes Risk, Anemia Risk"
+124,6.4,330,"Anemia Risk, Heart Disease Risk"
+205,14.6,175,Diabetes Risk
+89,14.8,181,Healthy
+79,12.4,161,Healthy
+105,5.8,246,"Anemia Risk, Heart Disease Risk"
+216,5.2,250,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+103,15.3,189,Healthy
+77,12.5,333,Heart Disease Risk
+215,6.5,256,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+193,14.9,308,"Diabetes Risk, Heart Disease Risk"
+74,14.6,344,Heart Disease Risk
+80,14.2,258,Heart Disease Risk
+101,13.0,315,Heart Disease Risk
+292,13.6,280,"Diabetes Risk, Heart Disease Risk"
+295,13.3,151,Diabetes Risk
+224,12.1,207,Diabetes Risk
+221,12.4,202,Diabetes Risk
+220,15.0,172,Diabetes Risk
+290,7.9,198,"Diabetes Risk, Anemia Risk"
+183,14.6,286,"Diabetes Risk, Heart Disease Risk"
+275,8.5,301,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+85,9.2,174,Anemia Risk
+92,12.4,186,Healthy
+78,12.7,164,Healthy
+118,13.2,254,Heart Disease Risk
+115,14.5,270,Heart Disease Risk
+109,13.6,184,Healthy
+209,5.9,162,"Diabetes Risk, Anemia Risk"
+91,12.0,159,Healthy
+287,12.1,281,"Diabetes Risk, Heart Disease Risk"
+89,7.6,348,"Anemia Risk, Heart Disease Risk"
+100,13.0,170,Healthy
+201,6.5,288,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+220,14.5,247,"Diabetes Risk, Heart Disease Risk"
+223,6.6,334,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+243,15.2,211,Diabetes Risk
+236,12.2,193,Diabetes Risk
+99,12.9,184,Healthy
+99,13.2,192,Healthy
+203,12.1,210,Diabetes Risk
+85,8.4,175,Anemia Risk
+86,7.5,178,Anemia Risk
+106,7.4,186,Anemia Risk
+288,5.6,217,"Diabetes Risk, Anemia Risk"
+254,9.7,337,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+71,13.1,178,Healthy
+123,13.4,319,Heart Disease Risk
+97,15.1,263,Heart Disease Risk
+126,14.5,257,Heart Disease Risk
+283,6.7,301,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+213,12.7,338,"Diabetes Risk, Heart Disease Risk"
+200,5.3,301,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+105,7.7,181,Anemia Risk
+95,9.7,187,Anemia Risk
+98,12.3,188,Healthy
+289,8.6,181,"Diabetes Risk, Anemia Risk"
+116,7.0,273,"Anemia Risk, Heart Disease Risk"
+75,6.9,161,Anemia Risk
+114,5.3,252,"Anemia Risk, Heart Disease Risk"
+244,8.2,187,"Diabetes Risk, Anemia Risk"
+205,14.4,210,Diabetes Risk
+268,8.1,211,"Diabetes Risk, Anemia Risk"
+196,9.0,196,"Diabetes Risk, Anemia Risk"
+207,12.7,339,"Diabetes Risk, Heart Disease Risk"
+248,6.2,165,"Diabetes Risk, Anemia Risk"
+193,9.1,328,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+284,13.4,176,Diabetes Risk
+103,12.2,341,Heart Disease Risk
+196,5.8,282,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+228,16.0,194,Diabetes Risk
+78,15.6,342,Heart Disease Risk
+107,14.3,288,Heart Disease Risk
+111,14.0,315,Heart Disease Risk
+81,8.0,209,Anemia Risk
+187,15.3,330,"Diabetes Risk, Heart Disease Risk"
+88,6.0,324,"Anemia Risk, Heart Disease Risk"
+287,12.8,340,"Diabetes Risk, Heart Disease Risk"
+249,8.4,246,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+104,9.0,258,"Anemia Risk, Heart Disease Risk"
+97,7.5,172,Anemia Risk
+276,13.4,160,Diabetes Risk
+210,6.9,202,"Diabetes Risk, Anemia Risk"
+93,6.5,187,Anemia Risk
+224,13.2,172,Diabetes Risk
+72,12.8,175,Healthy
+117,9.1,308,"Anemia Risk, Heart Disease Risk"
+95,12.3,155,Healthy
+222,12.2,290,"Diabetes Risk, Heart Disease Risk"
+81,14.2,151,Healthy
+95,5.4,163,Anemia Risk
+245,15.1,344,"Diabetes Risk, Heart Disease Risk"
+86,15.4,279,Heart Disease Risk
+79,9.9,257,"Anemia Risk, Heart Disease Risk"
+79,14.1,187,Healthy
+187,5.4,347,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+100,15.7,333,Heart Disease Risk
+89,14.1,191,Healthy
+216,14.1,295,"Diabetes Risk, Heart Disease Risk"
+106,6.0,179,Anemia Risk
+94,12.2,320,Heart Disease Risk
+94,5.2,159,Anemia Risk
+91,14.6,286,Heart Disease Risk
+85,9.8,263,"Anemia Risk, Heart Disease Risk"
+299,9.8,200,"Diabetes Risk, Anemia Risk"
+250,12.2,241,"Diabetes Risk, Heart Disease Risk"
+246,14.3,307,"Diabetes Risk, Heart Disease Risk"
+105,12.8,165,Healthy
+76,7.2,186,Anemia Risk
+193,8.8,184,"Diabetes Risk, Anemia Risk"
+248,14.2,176,Diabetes Risk
+281,12.3,216,Diabetes Risk
+294,8.1,261,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+96,9.0,211,Anemia Risk
+238,7.0,173,"Diabetes Risk, Anemia Risk"
+255,12.4,217,Diabetes Risk
+110,15.1,333,Heart Disease Risk
+203,5.7,178,"Diabetes Risk, Anemia Risk"
+93,6.5,291,"Anemia Risk, Heart Disease Risk"
+130,14.0,244,Heart Disease Risk
+288,8.4,244,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+238,14.9,348,"Diabetes Risk, Heart Disease Risk"
+116,15.0,297,Heart Disease Risk
+98,13.5,304,Heart Disease Risk
+287,7.1,336,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+103,14.2,302,Heart Disease Risk
+74,13.7,328,Heart Disease Risk
+77,15.1,279,Heart Disease Risk
+89,14.8,169,Healthy
+73,14.2,191,Healthy
+270,8.2,173,"Diabetes Risk, Anemia Risk"
+234,6.7,270,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+225,12.4,190,Diabetes Risk
+114,14.5,272,Heart Disease Risk
+298,13.6,262,"Diabetes Risk, Heart Disease Risk"
+101,14.2,187,Healthy
+106,15.1,172,Healthy
+87,14.8,171,Healthy
+82,12.7,197,Healthy
+108,16.0,246,Heart Disease Risk
+187,7.1,302,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+238,7.3,313,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+81,13.6,262,Heart Disease Risk
+72,13.7,153,Healthy
+188,12.9,204,Diabetes Risk
+128,8.7,299,"Anemia Risk, Heart Disease Risk"
+106,12.3,302,Heart Disease Risk
+100,8.3,152,Anemia Risk
+194,8.6,157,"Diabetes Risk, Anemia Risk"
+262,15.0,323,"Diabetes Risk, Heart Disease Risk"
+244,14.5,184,Diabetes Risk
+254,7.2,268,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+236,8.4,274,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+84,14.1,153,Healthy
+100,12.9,168,Healthy
+86,9.0,323,"Anemia Risk, Heart Disease Risk"
+77,13.1,188,Healthy
+100,5.3,212,Anemia Risk
+296,8.7,214,"Diabetes Risk, Anemia Risk"
+74,6.1,181,Anemia Risk
+242,6.0,181,"Diabetes Risk, Anemia Risk"
+85,13.2,323,Heart Disease Risk
+97,13.9,169,Healthy
+97,7.8,193,Anemia Risk
+75,12.4,180,Healthy
+76,5.8,266,"Anemia Risk, Heart Disease Risk"
+79,9.8,182,Anemia Risk
+232,7.5,169,"Diabetes Risk, Anemia Risk"
+186,15.8,248,"Diabetes Risk, Heart Disease Risk"
+120,9.0,318,"Anemia Risk, Heart Disease Risk"
+83,5.8,323,"Anemia Risk, Heart Disease Risk"
+97,13.2,252,Heart Disease Risk
+207,12.5,213,Diabetes Risk
+90,7.0,170,Anemia Risk
+98,13.2,303,Heart Disease Risk
+242,13.5,176,Diabetes Risk
+181,12.0,215,Diabetes Risk
+259,9.6,220,"Diabetes Risk, Anemia Risk"
+73,6.0,244,"Anemia Risk, Heart Disease Risk"
+185,8.3,177,"Diabetes Risk, Anemia Risk"
+113,7.5,259,"Anemia Risk, Heart Disease Risk"
+208,14.0,335,"Diabetes Risk, Heart Disease Risk"
+100,8.6,183,Anemia Risk
+118,15.4,318,Heart Disease Risk
+201,9.2,260,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+80,5.0,198,Anemia Risk
+81,6.6,201,Anemia Risk
+92,5.3,217,Anemia Risk
+180,15.0,151,Diabetes Risk
+77,13.7,177,Healthy
+108,5.7,161,Anemia Risk
+79,5.6,240,"Anemia Risk, Heart Disease Risk"
+89,6.6,210,Anemia Risk
+284,14.3,156,Diabetes Risk
+268,12.0,216,Diabetes Risk
+252,14.0,209,Diabetes Risk
+99,13.4,194,Healthy
+294,9.4,193,"Diabetes Risk, Anemia Risk"
+82,13.9,197,Healthy
+82,15.6,199,Healthy
+199,13.7,318,"Diabetes Risk, Heart Disease Risk"
+93,5.8,249,"Anemia Risk, Heart Disease Risk"
+80,8.3,159,Anemia Risk
+100,16.0,281,Heart Disease Risk
+85,15.6,176,Healthy
+120,15.9,337,Heart Disease Risk
+118,14.1,327,Heart Disease Risk
+274,15.3,256,"Diabetes Risk, Heart Disease Risk"
+180,6.5,329,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+72,13.1,198,Healthy
+95,6.0,163,Anemia Risk
+78,7.7,180,Anemia Risk
+107,7.5,216,Anemia Risk
+97,8.3,292,"Anemia Risk, Heart Disease Risk"
+88,13.8,156,Healthy
+249,13.0,181,Diabetes Risk
+83,6.8,208,Anemia Risk
+94,6.9,179,Anemia Risk
+253,15.4,176,Diabetes Risk
+75,7.7,192,Anemia Risk
+229,7.3,273,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+85,8.3,205,Anemia Risk
+88,6.0,341,"Anemia Risk, Heart Disease Risk"
+72,12.3,191,Healthy
+97,8.5,204,Anemia Risk
+110,15.8,348,Heart Disease Risk
+282,7.5,337,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+103,13.6,190,Healthy
+73,6.0,185,Anemia Risk
+85,6.2,187,Anemia Risk
+270,7.6,346,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+99,5.4,193,Anemia Risk
+181,13.5,162,Diabetes Risk
+274,6.8,298,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+266,12.8,279,"Diabetes Risk, Heart Disease Risk"
+75,9.3,267,"Anemia Risk, Heart Disease Risk"
+217,12.4,197,Diabetes Risk
+110,13.2,187,Healthy
+93,7.7,165,Anemia Risk
+264,12.1,192,Diabetes Risk
+88,8.8,169,Anemia Risk
+91,5.2,205,Anemia Risk
+86,15.8,246,Heart Disease Risk
+285,9.7,210,"Diabetes Risk, Anemia Risk"
+83,14.4,182,Healthy
+104,12.3,180,Healthy
+75,6.4,161,Anemia Risk
+216,12.9,243,"Diabetes Risk, Heart Disease Risk"
+70,12.5,195,Healthy
+88,8.9,218,Anemia Risk
+72,12.9,154,Healthy
+232,14.5,199,Diabetes Risk
+82,14.3,255,Heart Disease Risk
+100,7.7,200,Anemia Risk
+109,14.5,321,Heart Disease Risk
+78,6.1,173,Anemia Risk
+80,8.7,191,Anemia Risk
+186,8.0,287,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+281,12.6,189,Diabetes Risk
+236,12.6,169,Diabetes Risk
+103,8.1,264,"Anemia Risk, Heart Disease Risk"
+70,9.6,170,Anemia Risk
+100,15.1,170,Healthy
+71,8.1,203,Anemia Risk
+239,15.3,213,Diabetes Risk
+91,13.0,161,Healthy
+92,8.0,206,Anemia Risk
+128,7.2,308,"Anemia Risk, Heart Disease Risk"
+240,15.8,172,Diabetes Risk
+268,9.0,279,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+231,14.2,322,"Diabetes Risk, Heart Disease Risk"
+88,15.5,185,Healthy
+97,14.6,265,Heart Disease Risk
+236,12.2,174,Diabetes Risk
+273,5.0,240,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+197,7.1,250,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+112,9.0,349,"Anemia Risk, Heart Disease Risk"
+90,5.5,198,Anemia Risk
+277,13.4,321,"Diabetes Risk, Heart Disease Risk"
+73,12.1,289,Heart Disease Risk
+297,12.5,161,Diabetes Risk
+96,13.4,246,Heart Disease Risk
+248,13.3,248,"Diabetes Risk, Heart Disease Risk"
+247,12.9,316,"Diabetes Risk, Heart Disease Risk"
+299,15.9,273,"Diabetes Risk, Heart Disease Risk"
+214,6.1,207,"Diabetes Risk, Anemia Risk"
+71,12.3,254,Heart Disease Risk
+91,5.8,155,Anemia Risk
+102,14.3,177,Healthy
+70,9.5,217,Anemia Risk
+90,7.2,300,"Anemia Risk, Heart Disease Risk"
+104,8.1,189,Anemia Risk
+87,13.6,166,Healthy
+116,7.1,331,"Anemia Risk, Heart Disease Risk"
+104,13.2,195,Healthy
+112,15.7,304,Heart Disease Risk
+192,15.5,167,Diabetes Risk
+214,13.8,160,Diabetes Risk
+102,13.4,163,Healthy
+78,14.4,310,Heart Disease Risk
+92,9.0,188,Anemia Risk
+99,5.2,165,Anemia Risk
+82,12.4,180,Healthy
+82,5.4,313,"Anemia Risk, Heart Disease Risk"
+280,9.8,163,"Diabetes Risk, Anemia Risk"
+99,14.5,316,Heart Disease Risk
+74,15.5,247,Heart Disease Risk
+76,15.8,245,Heart Disease Risk
+99,5.2,343,"Anemia Risk, Heart Disease Risk"
+210,14.4,155,Diabetes Risk
+243,13.5,206,Diabetes Risk
+83,12.9,326,Heart Disease Risk
+97,7.6,258,"Anemia Risk, Heart Disease Risk"
+109,15.8,155,Healthy
+129,6.6,350,"Anemia Risk, Heart Disease Risk"
+237,5.1,250,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+75,6.8,319,"Anemia Risk, Heart Disease Risk"
+110,9.0,218,Anemia Risk
+181,14.5,347,"Diabetes Risk, Heart Disease Risk"
+197,15.1,168,Diabetes Risk
+94,13.5,335,Heart Disease Risk
+217,6.8,168,"Diabetes Risk, Anemia Risk"
+87,14.6,152,Healthy
+251,14.6,267,"Diabetes Risk, Heart Disease Risk"
+210,14.3,286,"Diabetes Risk, Heart Disease Risk"
+215,13.4,153,Diabetes Risk
+88,8.6,305,"Anemia Risk, Heart Disease Risk"
+235,8.2,198,"Diabetes Risk, Anemia Risk"
+200,13.2,287,"Diabetes Risk, Heart Disease Risk"
+225,15.7,173,Diabetes Risk
+77,13.6,343,Heart Disease Risk
+201,14.8,203,Diabetes Risk
+109,14.7,177,Healthy
+291,5.2,246,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+101,9.4,176,Anemia Risk
+232,6.1,197,"Diabetes Risk, Anemia Risk"
+78,7.0,347,"Anemia Risk, Heart Disease Risk"
+242,7.2,183,"Diabetes Risk, Anemia Risk"
+71,13.3,157,Healthy
+82,13.0,322,Heart Disease Risk
+72,15.6,189,Healthy
+91,14.8,159,Healthy
+191,6.8,187,"Diabetes Risk, Anemia Risk"
+85,9.6,162,Anemia Risk
+286,13.4,189,Diabetes Risk
+268,13.6,201,Diabetes Risk
+239,15.5,213,Diabetes Risk
+253,13.3,219,Diabetes Risk
+91,6.2,177,Anemia Risk
+95,9.1,184,Anemia Risk
+282,8.8,173,"Diabetes Risk, Anemia Risk"
+211,14.3,179,Diabetes Risk
+286,9.7,274,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+84,12.0,152,Healthy
+103,14.1,193,Healthy
+230,6.8,339,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+287,12.5,277,"Diabetes Risk, Heart Disease Risk"
+89,5.7,209,Anemia Risk
+243,8.7,261,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+89,9.3,179,Anemia Risk
+285,7.5,345,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+187,12.1,195,Diabetes Risk
+72,5.5,312,"Anemia Risk, Heart Disease Risk"
+88,15.9,176,Healthy
+192,14.9,187,Diabetes Risk
+72,14.9,155,Healthy
+94,9.4,154,Anemia Risk
+256,12.0,315,"Diabetes Risk, Heart Disease Risk"
+199,6.1,173,"Diabetes Risk, Anemia Risk"
+100,8.9,154,Anemia Risk
+87,7.8,161,Anemia Risk
+80,15.2,160,Healthy
+116,15.7,332,Heart Disease Risk
+98,13.9,304,Heart Disease Risk
+118,12.2,336,Heart Disease Risk
+222,13.2,211,Diabetes Risk
+282,13.6,160,Diabetes Risk
+187,5.6,302,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+104,9.9,179,Anemia Risk
+91,5.3,185,Anemia Risk
+182,9.6,220,"Diabetes Risk, Anemia Risk"
+92,12.2,177,Healthy
+207,9.4,173,"Diabetes Risk, Anemia Risk"
+76,7.8,215,Anemia Risk
+71,6.6,264,"Anemia Risk, Heart Disease Risk"
+277,12.2,241,"Diabetes Risk, Heart Disease Risk"
+88,14.1,350,Heart Disease Risk
+298,14.8,186,Diabetes Risk
+274,5.6,202,"Diabetes Risk, Anemia Risk"
+187,9.1,191,"Diabetes Risk, Anemia Risk"
+263,12.8,328,"Diabetes Risk, Heart Disease Risk"
+197,5.1,314,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+96,14.1,350,Heart Disease Risk
+91,9.2,179,Anemia Risk
+78,15.5,157,Healthy
+268,14.1,296,"Diabetes Risk, Heart Disease Risk"
+239,12.8,164,Diabetes Risk
+298,14.3,206,Diabetes Risk
+73,5.4,325,"Anemia Risk, Heart Disease Risk"
+124,15.0,289,Heart Disease Risk
+81,6.0,165,Anemia Risk
+204,14.3,185,Diabetes Risk
+266,13.0,216,Diabetes Risk
+95,7.1,246,"Anemia Risk, Heart Disease Risk"
+280,14.5,220,Diabetes Risk
+183,9.2,171,"Diabetes Risk, Anemia Risk"
+109,7.4,242,"Anemia Risk, Heart Disease Risk"
+101,8.1,185,Anemia Risk
+107,7.1,209,Anemia Risk
+214,12.1,251,"Diabetes Risk, Heart Disease Risk"
+237,7.6,282,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+263,12.7,166,Diabetes Risk
+94,13.9,269,Heart Disease Risk
+271,13.7,204,Diabetes Risk
+96,14.7,196,Healthy
+84,13.3,337,Heart Disease Risk
+107,15.1,295,Heart Disease Risk
+250,7.6,312,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+198,5.6,182,"Diabetes Risk, Anemia Risk"
+120,13.5,302,Heart Disease Risk
+236,14.1,154,Diabetes Risk
+256,15.8,177,Diabetes Risk
+89,12.6,188,Healthy
+101,14.6,350,Heart Disease Risk
+83,15.1,193,Healthy
+75,15.4,266,Heart Disease Risk
+286,16.0,211,Diabetes Risk
+189,13.2,219,Diabetes Risk
+247,6.3,260,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+183,12.1,168,Diabetes Risk
+228,14.9,204,Diabetes Risk
+92,13.8,193,Healthy
+108,12.8,168,Healthy
+206,15.3,171,Diabetes Risk
+293,7.2,296,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+102,15.6,273,Heart Disease Risk
+289,8.0,156,"Diabetes Risk, Anemia Risk"
+251,6.5,208,"Diabetes Risk, Anemia Risk"
+83,15.5,257,Heart Disease Risk
+72,15.4,173,Healthy
+105,8.7,154,Anemia Risk
+123,5.4,326,"Anemia Risk, Heart Disease Risk"
+122,12.1,274,Heart Disease Risk
+111,15.4,279,Heart Disease Risk
+86,9.6,189,Anemia Risk
+201,14.4,241,"Diabetes Risk, Heart Disease Risk"
+101,8.1,278,"Anemia Risk, Heart Disease Risk"
+115,12.5,247,Heart Disease Risk
+85,15.4,178,Healthy
+240,13.4,197,Diabetes Risk
+83,12.9,179,Healthy
+110,12.9,185,Healthy
+120,5.7,250,"Anemia Risk, Heart Disease Risk"
+197,12.8,192,Diabetes Risk
+105,7.6,298,"Anemia Risk, Heart Disease Risk"
+102,13.0,157,Healthy
+88,5.0,350,"Anemia Risk, Heart Disease Risk"
+95,14.3,306,Heart Disease Risk
+124,7.7,315,"Anemia Risk, Heart Disease Risk"
+201,15.2,188,Diabetes Risk
+267,14.6,277,"Diabetes Risk, Heart Disease Risk"
+85,7.2,199,Anemia Risk
+236,14.8,301,"Diabetes Risk, Heart Disease Risk"
+281,12.9,350,"Diabetes Risk, Heart Disease Risk"
+121,13.2,341,Heart Disease Risk
+218,5.4,281,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+102,15.0,192,Healthy
+126,8.3,252,"Anemia Risk, Heart Disease Risk"
+86,12.4,291,Heart Disease Risk
+199,12.9,214,Diabetes Risk
+73,5.6,160,Anemia Risk
+104,5.7,216,Anemia Risk
+219,15.7,274,"Diabetes Risk, Heart Disease Risk"
+234,14.3,193,Diabetes Risk
+99,5.6,175,Anemia Risk
+272,15.3,216,Diabetes Risk
+97,13.4,258,Heart Disease Risk
+266,14.5,164,Diabetes Risk
+106,14.2,276,Heart Disease Risk
+88,12.5,279,Heart Disease Risk
+182,13.4,155,Diabetes Risk
+107,13.8,166,Healthy
+98,6.5,213,Anemia Risk
+259,15.8,202,Diabetes Risk
+108,7.5,284,"Anemia Risk, Heart Disease Risk"
+70,9.3,214,Anemia Risk
+262,7.0,161,"Diabetes Risk, Anemia Risk"
+300,8.2,154,"Diabetes Risk, Anemia Risk"
+213,7.8,181,"Diabetes Risk, Anemia Risk"
+105,14.2,194,Healthy
+106,9.2,205,Anemia Risk
+256,5.0,154,"Diabetes Risk, Anemia Risk"
+95,13.0,285,Heart Disease Risk
+190,12.4,198,Diabetes Risk
+88,7.3,212,Anemia Risk
+261,15.3,203,Diabetes Risk
+285,12.5,173,Diabetes Risk
+283,7.6,298,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+101,13.5,168,Healthy
+260,14.4,189,Diabetes Risk
+223,16.0,296,"Diabetes Risk, Heart Disease Risk"
+89,12.1,259,Heart Disease Risk
+275,8.7,179,"Diabetes Risk, Anemia Risk"
+191,13.3,267,"Diabetes Risk, Heart Disease Risk"
+123,5.0,315,"Anemia Risk, Heart Disease Risk"
+78,9.5,178,Anemia Risk
+76,13.5,153,Healthy
+96,15.7,188,Healthy
+212,15.2,343,"Diabetes Risk, Heart Disease Risk"
+86,8.2,307,"Anemia Risk, Heart Disease Risk"
+123,12.9,248,Heart Disease Risk
+205,12.2,191,Diabetes Risk
+257,7.2,293,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+105,14.4,191,Healthy
+214,13.3,209,Diabetes Risk
+225,14.0,246,"Diabetes Risk, Heart Disease Risk"
+98,15.9,251,Heart Disease Risk
+94,6.5,152,Anemia Risk
+119,15.7,345,Heart Disease Risk
+105,9.7,179,Anemia Risk
+294,15.3,171,Diabetes Risk
+276,14.7,151,Diabetes Risk
+211,14.6,181,Diabetes Risk
+102,15.9,178,Healthy
+110,7.8,187,Anemia Risk
+86,8.4,170,Anemia Risk
+82,9.2,206,Anemia Risk
+107,13.4,182,Healthy
+110,13.8,334,Heart Disease Risk
+76,13.7,289,Heart Disease Risk
+83,14.2,163,Healthy
+199,8.1,269,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+102,12.8,156,Healthy
+83,15.5,151,Healthy
+198,14.1,155,Diabetes Risk
+184,12.2,160,Diabetes Risk
+291,12.6,193,Diabetes Risk
+108,13.3,174,Healthy
+269,7.4,323,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+120,15.5,315,Heart Disease Risk
+72,8.3,338,"Anemia Risk, Heart Disease Risk"
+181,5.9,214,"Diabetes Risk, Anemia Risk"
+70,13.7,169,Healthy
+87,7.7,293,"Anemia Risk, Heart Disease Risk"
+125,14.7,343,Heart Disease Risk
+89,5.4,215,Anemia Risk
+107,15.8,157,Healthy
+88,6.6,319,"Anemia Risk, Heart Disease Risk"
+119,14.6,251,Heart Disease Risk
+96,7.5,153,Anemia Risk
+82,15.8,186,Healthy
+110,15.8,170,Healthy
+98,12.4,329,Heart Disease Risk
+93,8.0,217,Anemia Risk
+129,6.4,332,"Anemia Risk, Heart Disease Risk"
+90,12.1,182,Healthy
+268,8.2,172,"Diabetes Risk, Anemia Risk"
+83,14.5,172,Healthy
+259,6.4,320,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+271,12.4,162,Diabetes Risk
+276,12.7,177,Diabetes Risk
+184,8.9,162,"Diabetes Risk, Anemia Risk"
+87,9.5,156,Anemia Risk
+102,14.5,321,Heart Disease Risk
+293,5.4,207,"Diabetes Risk, Anemia Risk"
+125,13.7,298,Heart Disease Risk
+202,14.5,264,"Diabetes Risk, Heart Disease Risk"
+71,8.2,153,Anemia Risk
+108,15.5,333,Heart Disease Risk
+83,12.6,170,Healthy
+269,14.5,212,Diabetes Risk
+292,13.3,215,Diabetes Risk
+276,7.6,271,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+92,13.1,192,Healthy
+101,6.2,166,Anemia Risk
+229,9.2,285,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+81,5.6,195,Anemia Risk
+87,14.1,342,Heart Disease Risk
+76,13.7,197,Healthy
+94,15.8,174,Healthy
+287,6.2,274,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+184,6.8,350,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+218,7.0,326,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+86,7.7,165,Anemia Risk
+249,7.1,292,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+275,7.0,274,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+77,15.8,279,Heart Disease Risk
+208,15.3,157,Diabetes Risk
+94,14.6,288,Heart Disease Risk
+119,9.7,311,"Anemia Risk, Heart Disease Risk"
+80,13.9,257,Heart Disease Risk
+70,16.0,199,Healthy
+192,6.0,349,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+95,14.5,150,Healthy
+72,13.9,160,Healthy
+252,15.1,296,"Diabetes Risk, Heart Disease Risk"
+83,7.8,196,Anemia Risk
+74,15.4,198,Healthy
+96,6.0,158,Anemia Risk
+231,12.3,206,Diabetes Risk
+72,12.4,285,Heart Disease Risk
+238,7.2,150,"Diabetes Risk, Anemia Risk"
+79,15.2,332,Heart Disease Risk
+242,13.4,163,Diabetes Risk
+95,15.6,194,Healthy
+222,12.7,201,Diabetes Risk
+237,14.0,215,Diabetes Risk
+194,6.1,269,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+71,12.9,187,Healthy
+277,8.9,198,"Diabetes Risk, Anemia Risk"
+190,15.4,210,Diabetes Risk
+241,12.5,193,Diabetes Risk
+94,7.7,215,Anemia Risk
+91,12.8,288,Heart Disease Risk
+90,7.1,195,Anemia Risk
+80,6.9,217,Anemia Risk
+108,6.1,334,"Anemia Risk, Heart Disease Risk"
+107,8.8,204,Anemia Risk
+73,14.0,240,Heart Disease Risk
+104,6.7,219,Anemia Risk
+129,12.3,310,Heart Disease Risk
+300,12.6,289,"Diabetes Risk, Heart Disease Risk"
+291,6.3,202,"Diabetes Risk, Anemia Risk"
+110,5.9,173,Anemia Risk
+78,12.6,156,Healthy
+225,9.2,320,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+76,14.0,305,Heart Disease Risk
+96,6.6,166,Anemia Risk
+92,13.9,274,Heart Disease Risk
+99,7.2,178,Anemia Risk
+247,13.2,324,"Diabetes Risk, Heart Disease Risk"
+97,15.1,188,Healthy
+91,14.6,166,Healthy
+114,14.1,308,Heart Disease Risk
+213,9.1,174,"Diabetes Risk, Anemia Risk"
+80,15.8,309,Heart Disease Risk
+241,13.3,220,Diabetes Risk
+102,13.1,294,Heart Disease Risk
+84,8.3,170,Anemia Risk
+95,9.4,188,Anemia Risk
+282,13.1,159,Diabetes Risk
+183,12.1,335,"Diabetes Risk, Heart Disease Risk"
+71,13.7,173,Healthy
+78,6.7,182,Anemia Risk
+95,5.8,200,Anemia Risk
+226,5.2,348,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+81,13.4,273,Heart Disease Risk
+285,5.9,159,"Diabetes Risk, Anemia Risk"
+262,15.9,162,Diabetes Risk
+97,15.1,179,Healthy
+108,9.2,315,"Anemia Risk, Heart Disease Risk"
+87,9.6,257,"Anemia Risk, Heart Disease Risk"
+255,14.5,260,"Diabetes Risk, Heart Disease Risk"
+82,15.1,185,Healthy
+242,13.5,187,Diabetes Risk
+83,8.4,196,Anemia Risk
+76,13.3,305,Heart Disease Risk
+195,15.4,299,"Diabetes Risk, Heart Disease Risk"
+82,5.5,204,Anemia Risk
+82,8.6,185,Anemia Risk
+78,9.8,170,Anemia Risk
+104,14.8,347,Heart Disease Risk
+124,15.4,310,Heart Disease Risk
+72,12.4,314,Heart Disease Risk
+196,13.9,186,Diabetes Risk
+94,12.7,160,Healthy
+252,13.9,202,Diabetes Risk
+211,7.5,207,"Diabetes Risk, Anemia Risk"
+229,13.9,272,"Diabetes Risk, Heart Disease Risk"
+71,6.6,196,Anemia Risk
+212,7.9,256,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+282,7.3,187,"Diabetes Risk, Anemia Risk"
+105,6.8,157,Anemia Risk
+91,6.3,171,Anemia Risk
+298,12.7,204,Diabetes Risk
+263,9.4,220,"Diabetes Risk, Anemia Risk"
+73,14.8,161,Healthy
+208,15.2,332,"Diabetes Risk, Heart Disease Risk"
+288,7.8,259,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+213,9.6,178,"Diabetes Risk, Anemia Risk"
+249,9.8,247,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+288,14.9,197,Diabetes Risk
+109,9.6,195,Anemia Risk
+74,12.7,179,Healthy
+188,12.3,165,Diabetes Risk
+274,13.3,186,Diabetes Risk
+225,14.2,308,"Diabetes Risk, Heart Disease Risk"
+228,13.7,154,Diabetes Risk
+80,6.2,335,"Anemia Risk, Heart Disease Risk"
+121,9.0,257,"Anemia Risk, Heart Disease Risk"
+87,13.1,306,Heart Disease Risk
+202,6.3,340,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+82,15.0,178,Healthy
+197,14.6,206,Diabetes Risk
+105,14.2,191,Healthy
+95,13.2,275,Heart Disease Risk
+288,6.1,347,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+95,13.1,176,Healthy
+86,9.8,181,Anemia Risk
+75,9.5,184,Anemia Risk
+109,14.8,200,Healthy
+90,13.3,161,Healthy
+266,7.6,184,"Diabetes Risk, Anemia Risk"
+229,15.2,331,"Diabetes Risk, Heart Disease Risk"
+115,13.4,318,Heart Disease Risk
+224,14.7,186,Diabetes Risk
+97,15.8,198,Healthy
+99,14.1,161,Healthy
+228,8.0,158,"Diabetes Risk, Anemia Risk"
+109,14.0,179,Healthy
+109,6.4,152,Anemia Risk
+73,12.6,293,Heart Disease Risk
+70,9.5,163,Anemia Risk
+79,12.4,176,Healthy
+102,7.6,281,"Anemia Risk, Heart Disease Risk"
+182,9.4,240,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+237,5.3,156,"Diabetes Risk, Anemia Risk"
+100,13.3,198,Healthy
+105,15.6,196,Healthy
+96,6.4,157,Anemia Risk
+294,13.8,154,Diabetes Risk
+295,15.0,212,Diabetes Risk
+281,13.7,209,Diabetes Risk
+87,13.8,310,Heart Disease Risk
+230,9.4,284,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+106,15.4,303,Heart Disease Risk
+259,14.8,220,Diabetes Risk
+278,5.9,207,"Diabetes Risk, Anemia Risk"
+222,12.9,297,"Diabetes Risk, Heart Disease Risk"
+106,9.9,207,Anemia Risk
+72,14.9,186,Healthy
+107,9.7,307,"Anemia Risk, Heart Disease Risk"
+203,13.6,203,Diabetes Risk
+283,13.7,273,"Diabetes Risk, Heart Disease Risk"
+281,15.3,307,"Diabetes Risk, Heart Disease Risk"
+70,14.3,176,Healthy
+75,6.1,164,Anemia Risk
+92,15.7,257,Heart Disease Risk
+114,9.8,305,"Anemia Risk, Heart Disease Risk"
+220,6.4,268,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+114,5.7,310,"Anemia Risk, Heart Disease Risk"
+87,6.0,188,Anemia Risk
+76,5.2,176,Anemia Risk
+84,9.4,317,"Anemia Risk, Heart Disease Risk"
+192,12.5,159,Diabetes Risk
+88,7.7,178,Anemia Risk
+98,9.5,168,Anemia Risk
+77,15.6,337,Heart Disease Risk
+71,12.4,269,Heart Disease Risk
+208,12.6,213,Diabetes Risk
+95,8.0,337,"Anemia Risk, Heart Disease Risk"
+249,15.6,333,"Diabetes Risk, Heart Disease Risk"
+110,8.1,190,Anemia Risk
+112,14.8,298,Heart Disease Risk
+70,5.9,177,Anemia Risk
+262,14.5,151,Diabetes Risk
+255,14.1,208,Diabetes Risk
+77,15.4,190,Healthy
+217,14.2,216,Diabetes Risk
+85,15.3,190,Healthy
+189,14.2,267,"Diabetes Risk, Heart Disease Risk"
+226,7.7,158,"Diabetes Risk, Anemia Risk"
+196,15.8,217,Diabetes Risk
+246,8.0,348,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+100,14.0,192,Healthy
+261,15.7,162,Diabetes Risk
+244,15.1,203,Diabetes Risk
+89,8.7,150,Anemia Risk
+210,15.6,175,Diabetes Risk
+189,13.9,200,Diabetes Risk
+212,15.1,279,"Diabetes Risk, Heart Disease Risk"
+86,13.8,299,Heart Disease Risk
+232,8.5,272,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+118,5.1,311,"Anemia Risk, Heart Disease Risk"
+239,13.7,326,"Diabetes Risk, Heart Disease Risk"
+101,6.5,326,"Anemia Risk, Heart Disease Risk"
+221,13.5,240,"Diabetes Risk, Heart Disease Risk"
+88,7.9,294,"Anemia Risk, Heart Disease Risk"
+101,14.1,200,Healthy
+87,7.6,160,Anemia Risk
+94,7.1,153,Anemia Risk
+74,7.6,312,"Anemia Risk, Heart Disease Risk"
+94,7.7,182,Anemia Risk
+259,6.8,219,"Diabetes Risk, Anemia Risk"
+198,5.2,299,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+285,14.8,307,"Diabetes Risk, Heart Disease Risk"
+285,9.5,315,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+78,12.1,164,Healthy
+93,15.2,186,Healthy
+94,12.1,243,Heart Disease Risk
+88,15.2,264,Heart Disease Risk
+268,15.5,204,Diabetes Risk
+88,13.9,167,Healthy
+113,9.1,286,"Anemia Risk, Heart Disease Risk"
+76,9.7,332,"Anemia Risk, Heart Disease Risk"
+241,15.9,215,Diabetes Risk
+98,8.5,309,"Anemia Risk, Heart Disease Risk"
+110,7.3,161,Anemia Risk
+94,9.0,182,Anemia Risk
+70,14.3,288,Heart Disease Risk
+255,13.3,300,"Diabetes Risk, Heart Disease Risk"
+90,14.6,348,Heart Disease Risk
+199,15.1,337,"Diabetes Risk, Heart Disease Risk"
+70,9.5,316,"Anemia Risk, Heart Disease Risk"
+209,5.4,186,"Diabetes Risk, Anemia Risk"
+251,13.7,283,"Diabetes Risk, Heart Disease Risk"
+123,7.7,315,"Anemia Risk, Heart Disease Risk"
+255,5.7,204,"Diabetes Risk, Anemia Risk"
+218,7.9,256,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+84,13.6,274,Heart Disease Risk
+88,13.2,191,Healthy
+194,13.4,196,Diabetes Risk
+276,14.0,167,Diabetes Risk
+187,14.2,303,"Diabetes Risk, Heart Disease Risk"
+187,6.8,319,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+269,13.5,202,Diabetes Risk
+70,13.9,163,Healthy
+297,14.4,183,Diabetes Risk
+105,5.7,201,Anemia Risk
+99,6.4,152,Anemia Risk
+222,14.6,208,Diabetes Risk
+190,13.7,271,"Diabetes Risk, Heart Disease Risk"
+272,7.6,208,"Diabetes Risk, Anemia Risk"
+200,15.9,151,Diabetes Risk
+282,15.1,220,Diabetes Risk
+96,8.3,341,"Anemia Risk, Heart Disease Risk"
+85,13.6,186,Healthy
+89,13.2,316,Heart Disease Risk
+240,5.3,288,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+274,5.2,345,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+110,15.0,183,Healthy
+290,7.6,346,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+123,15.5,298,Heart Disease Risk
+98,12.9,187,Healthy
+198,13.8,347,"Diabetes Risk, Heart Disease Risk"
+78,9.5,348,"Anemia Risk, Heart Disease Risk"
+91,7.0,178,Anemia Risk
+293,8.2,256,"Diabetes Risk, Anemia Risk, Heart Disease Risk"
+245,8.0,194,"Diabetes Risk, Anemia Risk"
+84,6.5,162,Anemia Risk
+97,5.6,152,Anemia Risk
+70,5.6,246,"Anemia Risk, Heart Disease Risk"
+99,7.6,169,Anemia Risk
+106,5.0,206,Anemia Risk
+102,5.6,180,Anemia Risk
+75,15.6,248,Heart Disease Risk
+190,5.7,186,"Diabetes Risk, Anemia Risk"
+124,13.3,251,Heart Disease Risk
+100,15.3,155,Healthy
+72,13.2,167,Healthy
+185,12.5,174,Diabetes Risk
+82,8.3,158,Anemia Risk
+109,15.7,319,Heart Disease Risk
+255,15.5,213,Diabetes Risk
+296,13.3,212,Diabetes Risk
+96,15.6,195,Healthy
+102,7.5,176,Anemia Risk
+215,15.6,160,Diabetes Risk
+104,15.0,242,Heart Disease Risk
+239,7.1,213,"Diabetes Risk, Anemia Risk"
